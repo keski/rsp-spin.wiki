@@ -1,5 +1,3 @@
-# Quick Start
-
 ## Build jar
 ```
 mvn clean compile assembly:single
