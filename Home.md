@@ -19,7 +19,7 @@ Add a ```jitpack.io``` to your pom and add a reference to the latest RSP-SPIN re
    <dependency>
       <groupId>com.github.keski</groupId>
       <artifactId>rsp-spin</artifactId>
-      <version>2.0.2</version>
+      <version>2.0.3</version>
    </dependency>
 </dependencies>
 ```
@@ -33,7 +33,7 @@ allprojects {
 }
 
 dependencies {
-   compile 'com.github.keski:rsp-spin:2.0.2'
+   compile 'com.github.keski:rsp-spin:2.0.3'
 }
 ```
 
